@@ -1,0 +1,1 @@
+java -jar ../bin/morphozoic.jar -organism morphozoic.applications.Pathfinder -metamorphDimension 3 -organismDimensions 10 10 -neighborhoodDimension 3 -numNeighborhoods 2 -genMetamorphs m.dat
